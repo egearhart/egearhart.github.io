@@ -1,9 +1,10 @@
 ---
+# Note- can use "quarto render" in terminal to render (will not update to website unless rendered here first!!)
 title: "Ezra Gearhart"
 subtitle: "Biologist and wilderness guide"
 # `profile.jpg` photo by Jan Tinneberg on https://unsplash.com
 image: profile.jpeg
-image-alt: "Photo of a door partially open revealing a green landscape"
+image-alt: "Photo of me doing bat research!"
 about: # https://quarto.org/docs/websites/website-about.html
   template: trestles
   links:
@@ -24,3 +25,4 @@ Reed College \| Portland, OR \| Sept 2023 - June 2027
 ## Experience
 
 Workplace \| Job title \| April 20XX - present
+

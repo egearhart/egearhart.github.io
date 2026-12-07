@@ -19,5 +19,26 @@
     "title": "Ezra Gearhart",
     "section": "Experience",
     "text": "Experience\nWorkplace | Job title | April 20XX - present"
+  },
+  {
+    "objectID": "Projects.html",
+    "href": "Projects.html",
+    "title": "Biology",
+    "section": "",
+    "text": "mm biology"
+  },
+  {
+    "objectID": "Projects.html#courses",
+    "href": "Projects.html#courses",
+    "title": "Biology",
+    "section": "Courses",
+    "text": "Courses\n\nAt Reed College"
+  },
+  {
+    "objectID": "Projects.html#other-experience",
+    "href": "Projects.html#other-experience",
+    "title": "Biology",
+    "section": "Other experience",
+    "text": "Other experience"
   }
 ]

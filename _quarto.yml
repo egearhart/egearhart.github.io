@@ -11,6 +11,8 @@ website:
     right:
       - text: Home
         href: index.qmd
+      - text: Work Experience
+        href: Projects.qmd
     tools: 
       - icon: github
         text: Github
@@ -18,5 +20,5 @@ website:
 
 format:
   html:
-    theme: [cosmo, styles.scss]
+    theme: [zephyr, styles.scss]
 
